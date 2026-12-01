@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>My Animal Safari</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <style>
+        body {
+            position: relative;
+        }
+
+        .safari-slide {
+            height: 200px;
+            text-align: center;
+            padding-top: 75px;
+            font-size: 1.8rem;
+            color: white;
+        }
+
+        .slide-forest {
+            background: darkgreen;
+        }
+
+        .slide-ocean {
+            background: steelblue;
+        }
+
+        .slide-desert {
+            background: orange;
+        }
+
+        .section {
+            padding: 70px 20px;
+            min-height: 300px;
+        }
+
+        #forest {
+            background: honeydew;
+        }
+
+        #ocean {
+            background: aliceblue;
+        }
+
+        #desert {
+            background: lightyellow;
+        }
+    </style>
+</head>
+
+<body data-spy="scroll" data-target="#safariNav" data-offset="60">
+
+    <!-- TOPIC 1, 2, 3: CAROUSEL -->
+    <div id="safariCarousel" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#safariCarousel" data-slide-to="0" class="active"></li>
+            <li data-target="#safariCarousel" data-slide-to="1"></li>
+            <li data-target="#safariCarousel" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active safari-slide slide-forest">🌿 Forest Safari</div>
+            <div class="carousel-item safari-slide slide-ocean">🌊 Ocean Safari</div>
+            <div class="carousel-item safari-slide slide-desert">🏜️ Desert Safari</div>
+        </div>
+        <a class="carousel-control-prev" href="#safariCarousel" data-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </a>
+        <a class="carousel-control-next" href="#safariCarousel" data-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </a>
+    </div>
+
+
+
+    <!-- TOPIC 4: SCROLLSPY -->
+    <nav id="safariNav" class="navbar navbar-expand-sm navbar-dark bg-dark sticky-top">
+        <span class="navbar-brand">🦁 Safari Guide</span>
+        <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="#forest">Forest</a></li>
+            <li class="nav-item"><a class="nav-link" href="#ocean">Ocean</a></li>
+            <li class="nav-item"><a class="nav-link" href="#desert">Desert</a></li>
+        </ul>
+    </nav>
+
+
+    <div class="container">
+        <div id="forest" class="section">
+            <h2>🌿 Forest Safari</h2>
+            <p>Explore tall trees and discover tigers, elephants, and monkeys!<br><br>
+                A forest safari offers an immersive wildlife encounter where every sensory detail deepens your
+                connection to the wilderness.<br><br>
+
+                Typical Safari Interactions<br><br>
+
+                • Tracking Wildlife: Your guide examines fresh pugmarks, broken twigs, and alarm calls from langurs or
+                spotted deer to predict the movement of elusive predators like tigers or leopards.<br><br>
+                • Observing Animal Behavior: Watching a herd of elephants cross a watering hole or seeing a peacock
+                display its feathers provides authentic insight into daily survival and social hierarchies.<br><br>
+                • Engaging with Naturalists: Asking your driver and naturalist about medicinal plants, bird species, and
+                local conservation efforts transforms a simple drive into an educational expedition.<br><br>
+                • Sensory Immersion: Listening to the crunch of dry leaves beneath the jeep's tires, feeling the crisp
+                morning mist, and spotting camouflaged creatures creates lasting memories.<br><br>
+            </p>
+        </div>
+        <div id="ocean" class="section">
+            <h2>🌊 Ocean Safari</h2>
+            <p>Dive deep and meet dolphins, sharks, and colourful clownfish!<br><br>
+                An ocean safari offers thrilling, respectful ways to connect with marine life in its natural habitat.
+                Rather than interfering with animals, the best encounters rely on quiet observation and letting curious
+                wildlife approach you on their own terms.<br><br>
+                Common types of interactions and best practices for a memorable trip include:<br><br>
+                • In-Water Encounters. Snorkeling or freediving alongside gentle giants like humpback whales, manta
+                rays, and whale sharks allows you to witness their grace up close without heavy scuba bubbles.<br><br>
+                • Boat-Based Watching. Scanning the horizon from a zodiac or catamaran lets you spot breaching whales,
+                playful dolphin pods riding the bow wave, and sunbathing seals hauled out on rocky outcrops.<br><br>
+                • Kelp Forest & Reef Exploration. Drifting passively above vibrant coral gardens or towering kelp
+                forests reveals smaller, intricate interactions, such as clownfish darting into anemones or octopuses
+                camouflaging against the seabed.<br><br>
+                • Responsible Etiquette. Always keep a safe distance, avoid sudden splashing, never touch or chase
+                marine creatures, and let your guide position you calmly in the water.<br><br>
+            </p>
+        </div>
+        <div id="desert" class="section">
+            <h2>🏜️ Desert Safari</h2>
+            <p>Trek across the sand dunes and spot camels, lizards, and desert foxes!<br>
+                "Welcome everyone to the desert! Before we deflate the tires and hit the golden dunes, let’s do a quick
+                safety check. Please make sure your seatbelts are fastened securely and keep your hands inside the
+                vehicle at all times. Dune bashing gets bumpy, exhilarating, and fast! If anyone starts feeling motion
+                sick, just let me know immediately so I can slow down. Are you all ready for an unforgettable
+                adventure?"
+            </p>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>
